@@ -1,0 +1,308 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: white;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span,
+footer h2 span {
+    color: #ea4c89;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a,
+.nav-buttons a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover,
+.signin:hover {
+    color: #ea4c89;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.signup {
+    background: #ea4c89;
+    color: white !important;
+    padding: 13px 22px;
+    border-radius: 25px;
+}
+
+/* HERO */
+.hero {
+    background: #f9e7f0;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.tagline {
+    display: inline-block;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 400px;
+    padding: 18px;
+    border: none;
+    outline: none;
+    border-radius: 30px 0 0 30px;
+    font-size: 14px;
+}
+
+.search-box button {
+    background: #ea4c89;
+    color: white;
+    border: none;
+    padding: 18px 30px;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    font-size: 13px;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #555;
+    background: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 65px 6%;
+}
+
+.gallery-heading {
+    margin-bottom: 35px;
+}
+
+.gallery-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.gallery-heading p {
+    color: #777;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.design-card {
+    overflow: hidden;
+}
+
+.design-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.design-card img:hover {
+    transform: scale(1.04);
+}
+
+.card-info {
+    position: relative;
+    padding: 15px 3px;
+}
+
+.card-info h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.card-info p {
+    color: #888;
+    font-size: 13px;
+}
+
+.card-info span {
+    position: absolute;
+    right: 5px;
+    top: 25px;
+    font-size: 13px;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    margin: 30px;
+    color: #888;
+}
+
+/* JOIN */
+.join {
+    text-align: center;
+    background: #f9e7f0;
+    padding: 80px 20px;
+}
+
+.join h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.join p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.join-btn {
+    display: inline-block;
+    background: #ea4c89;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin: 10px;
+    font-size: 14px;
+}
+
+.copyright {
+    color: #aaa;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .search-box input {
+        width: 65%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-heading h2 {
+        font-size: 25px;
+    }
+
+    .join h2 {
+        font-size: 27px;
+    }
+}
+
+
+

@@ -1,0 +1,152 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dribbble - Discover Creative Designs</title>
+    <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">dribbble<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#">Inspiration</a>
+            <a href="#">Find Work</a>
+            <a href="#">Learn Design</a>
+            <a href="#">Go Pro</a>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="#" class="signin">Sign In</a>
+            <a href="#" class="signup">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <span class="tagline">Discover the world's best creative talent</span>
+
+        <h1>Discover the World's<br>
+            Top Designers</h1>
+
+        <p>Explore inspiring designs from creative professionals around the world.</p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search for designs, creators, inspiration...">
+            <button onclick="searchDesigns()">Search</button>
+        </div>
+
+        <div class="categories">
+            <span>Trending searches:</span>
+            <a href="#">Web Design</a>
+            <a href="#">UI/UX</a>
+            <a href="#">Branding</a>
+            <a href="#">Illustration</a>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery">
+        <div class="gallery-heading">
+            <h2>Explore inspiring designs</h2>
+            <p>Get inspired by creative work from talented designers.</p>
+        </div>
+
+        <div class="cards" id="designGallery">
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600"
+                     alt="Creative branding design">
+                <div class="card-info">
+                    <h3>Creative Branding</h3>
+                    <p>Studio Design</p>
+                    <span>♥ 120</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600"
+                     alt="Website design">
+                <div class="card-info">
+                    <h3>Website Design</h3>
+                    <p>Creative Agency</p>
+                    <span>♥ 250</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600"
+                     alt="UI design">
+                <div class="card-info">
+                    <h3>Modern UI Design</h3>
+                    <p>Design Studio</p>
+                    <span>♥ 180</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1557683316-973673baf926?w=600"
+                     alt="Abstract graphic design">
+                <div class="card-info">
+                    <h3>Abstract Graphics</h3>
+                    <p>Creative World</p>
+                    <span>♥ 320</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                     alt="Development workspace">
+                <div class="card-info">
+                    <h3>Developer Workspace</h3>
+                    <p>Pixel Studio</p>
+                    <span>♥ 210</span>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600"
+                     alt="Creative digital art">
+                <div class="card-info">
+                    <h3>Digital Art</h3>
+                    <p>Art House</p>
+                    <span>♥ 290</span>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results">No designs found.</p>
+    </section>
+
+    <!-- JOIN SECTION -->
+    <section class="join">
+        <h2>Find Your Next Design Inspiration</h2>
+
+        <p>Discover creative ideas, connect with designers,
+           and showcase your amazing work.</p>
+
+        <a href="#" class="join-btn">Join Dribbble</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>dribbble<span>.</span></h2>
+        <p>Created by: J.YUVASRI</p>
+        <p>Register Number: 26018406</p>
+        <p class="copyright">© 2026 Dribbble Clone. All rights reserved.</p>
+    </footer>
+
+    <script src="{% static 'home/js/script.js' %}"></script>
+
+</body>
+</html>
+
